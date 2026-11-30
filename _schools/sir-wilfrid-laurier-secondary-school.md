@@ -31,6 +31,6 @@ communications:
     note: "Alex Molnar responded inviting me to 11/12 classes. I proposed Monday, November 23."
   - date: "2026-11-27T11:50:00"
     method: "in-person"
-    note: "Visited the school. Alex Molnar is the teacher. He is alumni from our program. I left a QR code poster on the wall in the classroom and business cards. The visit went well. All high school students seem a bit bored in class. My motion videos got their attention. There were no particular students who were applying."
+    note: "Visited the school. Alex Molnar is the teacher. He is alumni from our program. After graduation, he became a professional photographer until the bottom fell out of that business. He then became a teacher. I left a QR code poster on the wall in the classroom and business cards. The visit went well. All high school students seem a bit bored in class. My motion videos got their attention. There were no particular students who were applying."
 
 ---
